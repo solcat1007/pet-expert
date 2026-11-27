@@ -1,0 +1,12 @@
+{
+  "name": "宠物健康问诊专家系统（猫狗）",
+  "short_name": "宠物问诊",
+  "description": "基于规则引擎与 CF 不确定性推理的猫狗健康科普工具",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f2027",
+  "theme_color": "#0f2027",
+  "lang": "zh-CN",
+  "icons": []
+}
